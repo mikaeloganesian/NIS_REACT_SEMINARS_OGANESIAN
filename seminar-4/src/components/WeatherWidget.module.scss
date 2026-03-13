@@ -1,0 +1,43 @@
+.container {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: #f0f9ff;
+}
+
+.containerDark {
+  border-color: #334155;
+  background: #1e293b;
+  color: #f1f5f9;
+}
+
+.title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.temp {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.city {
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.containerDark .city {
+  color: #94a3b8;
+}
+
+.emoji {
+  margin-left: auto;
+  font-size: 1.5rem;
+}

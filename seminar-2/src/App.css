@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f3f4f6;
+  color: #000000;
+}
+
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.todo-app {
+  width: 100%;
+  max-width: 640px;
+  background: #ffffff;
+  border-radius: 0;
+  padding: 24px 24px 28px;
+  box-shadow: none;
+  border: 1px solid #e5e7eb;
+}
+
+.todo-app h1 {
+  margin: 0 0 16px;
+  font-size: 1.8rem;
+  color: #000000;
+}
+
+.todo-input {
+  margin-bottom: 20px;
+}
+
+.todo-input__form {
+  display: flex;
+  gap: 8px;
+}
+
+.todo-input__form input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 0;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #111827;
+}
+
+.todo-input__form button {
+  padding: 8px 14px;
+  border-radius: 0;
+  border: 1px solid #d1d5db;
+  background: #e5e7eb;
+  color: #000000;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.todo-input__meta {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border-radius: 0;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  color: #000000;
+}
+
+.todo-item--completed {
+  border-color: #22c55e;
+  background: #ecfdf3;
+}
+
+.todo-item__delete {
+  border: none;
+  border-radius: 0;
+  padding: 4px 10px;
+  font-size: 0.85rem;
+  background: #ef4444;
+  color: #ffffff;
+  cursor: pointer;
+}
+
